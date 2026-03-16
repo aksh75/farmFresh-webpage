@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmFresh online</title>
+    <link rel="stylesheet" href="assignment1.css">
+    <script src="assignemnt1.js"></script>
+</head>
+<body>
+<div class="topbar">
+    <div class="search"  style="text-align: center;">
+        <input type="text" id="searchBox" placeholder="Search here...">
+        <button type="submit"><span>&#128269;</span> <!-- 🔍 --></button>
+    </div>
+
+<div class="sort" style="text-align: right;">
+    <label >Sort by</label>
+    <select onchange="sortItems(this.value)">
+    <option value="high">Price: High to Low</option>
+    <option value="low">Price: Low to High</option>
+    <option value="available">A-Z</option>
+    </select>
+</div>
+</div>
+<div class="slider">
+<div class="slides" id="slides">
+  <img src="img1.png">
+  <img src="img2.png">
+  <img src="img3.png">
+  <img src="img4.png">
+  <img src="img5.png">
+</div>
+</div>
+
+<div class="products">
+<div class="product">
+    <img src="p1.png" alt="tomato">
+   
+    <div class="details">
+
+        <span class="left"><h1>Tomato</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹20/kg</b></span>
+        <span class="right">Contact: 9876543210</span>
+
+        <span class="left">Farmer: Laxman</span>
+        <span class="right">Category: Vegetables</span>
+
+        <span class="left">Location: Nizamabad</span>
+        <span class="right">Stock: Available</span>
+    </div>
+</div>
+   
+<div class="product">
+    <img src="p2.png" alt="potato">
+ <div class="details">
+
+        <span class="left"><h1>Potato</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹40/kg</b></span>
+        <span class="right">Contact: 9753124680</span>
+
+        <span class="left">Farmer:ObulReddy</span>
+        <span class="right">Category:Vegetables</span>
+
+        <span class="left">Location:Allugadda</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+<div class="product">
+    <img src="p3.png" alt="onion">
+ <div class="details">
+
+        <span class="left"><h1>Onion</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹25/kg</b></span>
+        <span class="right">Contact: 9753124680</span>
+
+        <span class="left">Farmer:Venu</span>
+        <span class="right">Category:Vegetables</span>
+
+        <span class="left">Location:Erragadda</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+   <div class="product">
+    <img src="p4.png" alt="capsicum">
+ <div class="details">
+
+        <span class="left"><h1>Capsicum</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹30/kg</b></span>
+        <span class="right">Contact: 7013561016</span>
+
+        <span class="left">Farmer:Edukondal</span>
+        <span class="right">Category:Vegetables</span>
+
+        <span class="left">Location:Shimla</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+  <div class="product">
+    <img src="p5.png" alt="carrot" style="opacity: 50%;">
+ <div class="details">
+
+        <span class="left"><h1>Carrot</h3></span>
+        <span class="right" style="background-color: gray;color:aliceblue;height:24px;width:100px;
+                    border-radius:2px;font-size:13px; text-align: center;">Out of Stock</span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹15/kg</b></span>
+        <span class="right">Contact: 9753124680</span>
+
+        <span class="left">Farmer:Adavisesh</span>
+        <span class="right">Category:Vegetables</span>
+
+        <span class="left">Location:England</span>
+        <span class="right">Stock:Unavailable</span>
+    </div>
+</div>
+ 
+ <div class="product">
+    <img src="p6.png" alt="apple">
+ <div class="details">
+
+        <span class="left"><h1>Apple</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹150/kg</b></span>
+        <span class="right">Contact: 9396595965</span>
+
+        <span class="left">Farmer:Akachan</span>
+        <span class="right">Category:Fruits</span>
+
+        <span class="left">Location:Kashmir</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p7.png" alt="banana">
+ <div class="details">
+
+        <span class="left"><h1>Banana</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹40/dozens</b></span>
+        <span class="right">Contact: 9396595965</span>
+
+        <span class="left">Farmer:Akachan</span>
+        <span class="right">Category:Fruits</span>
+
+        <span class="left">Location:Kashmir</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p8.png" alt="papaya">
+ <div class="details">
+
+        <span class="left"><h1>Papaya</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹70/kg</b></span>
+        <span class="right">Contact: 9490368786</span>
+
+        <span class="left">Farmer:frierran</span>
+        <span class="right">Category:Fruits</span>
+
+        <span class="left">Location:Annaram</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p9.png" alt="strawberry">
+ <div class="details">
+
+        <span class="left"><h1>Strawberry</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹200/kg</b></span>
+        <span class="right">Contact: 9396595965</span>
+
+        <span class="left">Farmer:Fushichan</span>
+        <span class="right">Category:Fruits</span>
+
+        <span class="left">Location:Ooty</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p10.png" alt="orange">
+ <div class="details">
+
+        <span class="left"><h1>Orange</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹50/kg</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Shiro</span>
+        <span class="right">Category:Fruits</span>
+
+        <span class="left">Location:Nagpur</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p11.png" alt="curry leaves">
+ <div class="details">
+
+        <span class="left"><h1>Curry Leaves</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹10/stack</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Midori</span>
+        <span class="right">Category:Herbs</span>
+
+        <span class="left">Location:Mumbai</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p12.png" alt="spinach" style="opacity: 50%">
+ <div class="details">
+
+        <span class="left"><h1>Spinach</h3></span>
+        <span class="right" style="background-color: gray;color:aliceblue;height:24px;width:100px;
+                    border-radius:2px;font-size:13px; text-align: center;">Out of Stock</span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹15/stack</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Midori</span>
+        <span class="right">Category:Herbs</span>
+
+        <span class="left">Location:Mumbai</span>
+        <span class="right">Stock:Unavailable</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p13.png" alt="coriander leaves">
+ <div class="details">
+
+        <span class="left"><h1>Coriander Leaves</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹10/stack</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Midori</span>
+        <span class="right">Category:Herbs</span>
+
+        <span class="left">Location:Mumbai</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p14.png" alt="mint">
+ <div class="details">
+
+        <span class="left"><h1>Mint</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹10/stack</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Midori</span>
+        <span class="right">Category:Herbs</span>
+
+        <span class="left">Location:Mumbai</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+ <div class="product">
+    <img src="p15.png" alt="Lettuce">
+ <div class="details">
+
+        <span class="left"><h1>Lettuce</h3></span>
+        <span class="right"><button onclick="addToCart(this)">Add to Cart</button></span>
+
+        <span class="left" style="color:#487e5e"><b>Price: ₹20/stack</b></span>
+        <span class="right">Contact: 9396511588</span>
+
+        <span class="left">Farmer:Midori</span>
+        <span class="right">Category:Herbs</span>
+
+        <span class="left">Location:Mumbai</span>
+        <span class="right">Stock:Available</span>
+    </div>
+</div>
+</div>
+<div class="cart" style="text-align: center;">
+<h2>Cart</h2>
+
+<div id="cartItems">
+<p id="empty">Cart is empty</p>
+</div>
+
+<h3 id="total">Total: ₹0</h3>
+
+<button onclick="placeOrder()">Place Order</button>
+
+</div>
+</body>
+
+</html>
